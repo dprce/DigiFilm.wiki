@@ -21,8 +21,18 @@
 
 * autentifikacija
 
+## Korisnici
+* djelatnik
+* voditelj postupka digitalizacije
+* administrator informatičkog sustava
 # Nefunkcijski zahtjevi
 * ukupna duljina digitalizacije manja ili jednaka 45 minuta
+## Korisničke uloge
+* djelatnik koji unosi podatke
+* djelatnik koji samo pregledava podatke
+* voditelj postupka digitalizacije (može mijenjati sve podatke nakon unosa djelatnika)
+* administrator informatičkog sustava
+
 
 * pdf dokumenti za premještanje materijala
 

@@ -9,7 +9,7 @@ Tim:
 > Antonia Lubina - dokumentacija
 > Lovre Mastelić - frontend
 > Lovro Mišak - frontend
-> Dominik Prce - SQL arhitektura/backend
+> Dominik Prce - SQL arhitektura/full-stack
 > Anamaria Vitas - dizajn
 
 Nastavnik: Vlado Sruk

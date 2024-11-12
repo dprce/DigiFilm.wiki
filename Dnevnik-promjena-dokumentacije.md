@@ -8,3 +8,4 @@
 | 0.5  | Dodani sekvencijski dijagrami i uređena stranica sa analizom zahtjeva  | Antonia Lubina | 28.10.2024. |
 | 0.6  | Ispravljeni sekvencijski dijagrami, dodana još 2 nova  | Antonia Lubina | 05.11.2024. |
 | 0.7  | Dodana nadopuna funkcionalnih zahtjeva, popis aktora i njihovih funkcionalnih zahtjeva, popis ostalih zahtjeva  | Antonia Lubina | 11.11.2024. |
+| 0.8  | Dodane tablice baze podataka i relacijska shema  | Antonia Lubina | 12.11.2024. |

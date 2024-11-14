@@ -10,4 +10,5 @@
 | 0.7  | Dodana nadopuna funkcionalnih zahtjeva, popis aktora i njihovih funkcionalnih zahtjeva, popis ostalih zahtjeva  | Antonia Lubina | 11.11.2024. |
 | 0.8  | Dodane tablice baze podataka i relacijska shema  | Antonia Lubina | 12.11.2024. |
 | 0.9  | Izmjena dijagrama obrazaca uporabe, dodan tekstualni opis sekvencijskih dijagrama  | Antonia Lubina | 12.11.2024. |
-| 0.10  | Završna izmjena dijagrama obrazaca uporabe, sekvencijskih dijagrama, dodani opisi tablica baze podataka  | Antonia Lubina | 14.11.2024. |
+| 0.10 | Završna izmjena dijagrama obrazaca uporabe, sekvencijskih dijagrama, dodani opisi tablica baze podataka  | Antonia Lubina | 14.11.2024. |
+| 0.11 | Popunjavanje prikaza aktivnosti grupe, napravljen dnevnik sastajanja i ispunjena tablica aktivnosti | Nika Jelić | 15.11.2024. |

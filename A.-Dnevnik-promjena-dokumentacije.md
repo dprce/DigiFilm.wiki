@@ -11,5 +11,7 @@
 | 0.8  | Dodane tablice baze podataka i relacijska shema  | Antonia Lubina | 12.11.2024. |
 | 0.9  | Izmjena dijagrama obrazaca uporabe, dodan tekstualni opis sekvencijskih dijagrama  | Antonia Lubina | 12.11.2024. |
 | 0.10 | Završna izmjena dijagrama obrazaca uporabe, sekvencijskih dijagrama, dodani opisi tablica baze podataka  | Antonia Lubina | 14.11.2024. |
-| 0.11 | Popunjavanje prikaza aktivnosti grupe, napravljen dnevnik sastajanja i ispunjena tablica aktivnosti | Nika Jelić | 15.11.2024. |
-| 0.12 | Dodan dijagram razreda sa opisom veza i klasa  | Antonia Lubina | 15.11.2024. |
+| 0.11 | Dodana nadopuna u opisu projektnog zadataka | Anamaria Vitas | 14.11.2024. |
+| 0.12 | Popunjavanje prikaza aktivnosti grupe, napravljen dnevnik sastajanja i ispunjena tablica aktivnosti | Nika Jelić | 15.11.2024. |
+| 0.13 | Dodan dijagram razreda sa opisom veza i klasa  | Antonia Lubina | 15.11.2024. |
+| 0.14 | Dodana nadopuna poglavlja "Arhitektura i dizajn sustava" | Anamaria Vitas | 15.11.2024. |

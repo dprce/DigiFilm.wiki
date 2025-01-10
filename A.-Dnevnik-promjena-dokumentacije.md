@@ -15,4 +15,4 @@
 | 0.12 | Popunjavanje prikaza aktivnosti grupe, napravljen dnevnik sastajanja i ispunjena tablica aktivnosti | Nika Jelić | 15.11.2024. |
 | 0.13 | Dodan dijagram razreda sa opisom veza i klasa  | Antonia Lubina | 15.11.2024. |
 | 0.14 | Dodana nadopuna poglavlja "Arhitektura i dizajn sustava" | Anamaria Vitas | 15.11.2024. |
-| 0.15 | Ispravljene pogreške u dokumentaciji uočene nakon prve evaluacije projekta  | Antonia Lubina | 1.10.2025. |
+| 0.15 | Ispravljene pogreške u dokumentaciji uočene nakon prve evaluacije projekta  | Antonia Lubina | 10.1.2025. |

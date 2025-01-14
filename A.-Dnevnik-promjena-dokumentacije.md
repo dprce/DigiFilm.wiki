@@ -17,3 +17,4 @@
 | 0.14 | Dodana nadopuna poglavlja "Arhitektura i dizajn sustava" | Anamaria Vitas | 15.11.2024. |
 | 0.15 | Ispravljene pogreške u dokumentaciji uočene nakon prve evaluacije projekta  | Antonia Lubina | 10.1.2025. |
 | 0.16 | Dodano poglavlje "7. Tehnologije za implementaciju aplikacije"  | Antonia Lubina | 12.1.2025. |
+| 0.17 | Dodani dijagram stanja i dijagram aktivnosti  | Antonia Lubina | 14.1.2025. |

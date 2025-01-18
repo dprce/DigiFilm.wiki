@@ -18,3 +18,4 @@
 | 0.15 | Ispravljene pogreške u dokumentaciji uočene nakon prve evaluacije projekta  | Antonia Lubina | 10.1.2025. |
 | 0.16 | Dodano poglavlje "7. Tehnologije za implementaciju aplikacije"  | Antonia Lubina | 12.1.2025. |
 | 0.17 | Dodani dijagram stanja i dijagram aktivnosti  | Antonia Lubina | 14.1.2025. |
+| 0.18 | Ispravljeni dijagram stanja i aktivnosti, dodani njihovi tekstualni opisi  | Antonia Lubina | 18.1.2025. |

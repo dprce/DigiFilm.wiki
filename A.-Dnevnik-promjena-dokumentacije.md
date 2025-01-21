@@ -20,3 +20,4 @@
 | 0.17 | Dodani dijagram stanja i dijagram aktivnosti  | Antonia Lubina | 14.1.2025. |
 | 0.18 | Ispravljeni dijagram stanja i aktivnosti, dodani njihovi tekstualni opisi  | Antonia Lubina | 18.1.2025. |
 | 0.19 | Dodano poglavlje "9. Zaključak i budući rad"  | Antonia Lubina | 19.1.2025. |
+| 0.20 | Izmjena opisa baze podataka, dodan novi ER dijagram baze  | Antonia Lubina | 21.1.2025. |

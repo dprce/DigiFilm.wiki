@@ -22,4 +22,4 @@
 | 0.19 | Dodano poglavlje "9. Zaključak i budući rad"  | Antonia Lubina | 19.1.2025. |
 | 0.20 | Izmjena opisa baze podataka, dodan novi relacijski dijagram baze  | Antonia Lubina | 21.1.2025. |
 | 0.21 | Dodani dijagram razmještaja i dijagram komponenata  | Antonia Lubina | 21.1.2025. |
-| 0.22 | Izmjena dijagrama, dodani tekstualni opisi  | Antonia Lubina | 22.1.2025. |
+| 0.22 | Izmjena dijagrama, dodani tekstualni opisi, dodani dijagrami razreda  | Antonia Lubina | 22.1.2025. |

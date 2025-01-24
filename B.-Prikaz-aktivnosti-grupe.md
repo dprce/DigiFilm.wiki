@@ -141,5 +141,5 @@
 ![dijagram pregleda promjena](https://github.com/user-attachments/assets/b04ac977-8940-4d32-bd0c-44279a3f80db)
 
 # Ključni izazovi i rješenja
-*Zaključno: 
-**Projektni zadatak je uspješno završen, unatoč izazovima s kojima se tim suočio tijekom razvoja.
+* Zaključno: 
+** Projektni zadatak je uspješno završen, unatoč izazovima s kojima se tim suočio tijekom razvoja.

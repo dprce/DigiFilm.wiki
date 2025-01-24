@@ -101,41 +101,41 @@
 # Tablica aktivnosti
 | Stavka  | Anamaria Vitas | Antonia Lubina | Lovro Mišak | Lovre Mastelić | Dominik Prce | Luka Kolačević | Nika Jelić |
 | ------------- | ------------- |  ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Upravljanje projektom |  | | | | | | 8h | 
+| Upravljanje projektom |  | | | | | | 10h | 
 | Opis projektnog zadatka | 2h  | 2h |
-| Funkcionalni zahtjevi |   | 2h |
-| Opis pojedinih obrazaca |   | 3h |
-| Dijagram obrazaca |   | 3h |
-| Sekvencijski dijagrami |   | 5h |
-| Opis ostalih zahtjeva |   | 2h |
-| Arhitektura i dizajn sustava | 3h  | 
-| Baza podataka |   | 2h |
-| Dijagram razreda |   | 2h |
-| Dijagram stanja |   | 
+| Funkcionalni zahtjevi |   | 3h |
+| Opis pojedinih obrazaca |   | 5h |
+| Dijagram obrazaca |   | 5h |
+| Sekvencijski dijagrami |   | 7h |
+| Opis ostalih zahtjeva |   | 3h |
+| Arhitektura i dizajn sustava | 5h  | 
+| Baza podataka |   | 5h |
+| Dijagram razreda |   | 4h |
+| Dijagram stanja |   |  4h  | 
 | Dijagram aktivnosti |   | 
 | Dijagram komponenti |   | 
-| Korištene tehnologije i alati |   | 
-| Ispitivanje programskog rješenja |   | 
-| Dijagram razmještaja |   | 
-| Upute za puštanje u pogon |   | | | | | | | 
-| Dnevnik sastajanja |   | | | | | | 3h| 
-| Zaključak i budući rad |   | 
-| Popis literature |   | 
-| Proučavanje i učenje o korištenim tehnologijama |9h| 5h |10h|11h||| 9h |
-| Postavljanje baze podataka| | | | | 2| 2| |
-| Izrada arhitekture sustava| | | | | 2| 2|2h|
-| Implementacija korisničkih servisa za autentifikaciju i prijavu| | | | | 3| 3| 2h|
-| Upravljanje autentifikacijom pomoću JWT tokena i kolačića| | | | | 2| 2|2h |
-| Izrada dodatne funkcionalnosti (upis i dodjela uloga zaposlenicima)| | | | | 2| 2| 1h|
-| Testiranje funkcionalnosti i sigurnosti autentifikacije| | | | |3 |3 | 1h|
-| Deployanje aplikacije| | | | |5 |5 | |
-|Testiranje i povezivanje frontenda s backend API-jem| | | | |3 |3 | 2h| 
-|Postavljanje React projekta i strukture komponenti|||3h|3h||||
+| Korištene tehnologije i alati |   | 4h |
+| Ispitivanje programskog rješenja |   |   |3h |3h ||3h |
+| Dijagram razmještaja |   | 4h |
+| Upute za puštanje u pogon |   | | | | | | 4h| 
+| Dnevnik sastajanja |   | | | | | | 4h| 
+| Zaključak i budući rad |   |  3h|
+| Popis literature |   | 1h|
+| Proučavanje i učenje o korištenim tehnologijama |10h| 6h |11h|12h||| 10h |
+| Postavljanje baze podataka| | | | | 4h | 4h | |
+| Izrada arhitekture sustava| | | | | 4h | 4h |3h|
+| Implementacija korisničkih servisa za autentifikaciju i prijavu| | | | | 5h | 5h| 4h|
+| Upravljanje autentifikacijom pomoću JWT tokena i kolačića| | | | | 3h |3h  |2h |
+| Izrada dodatne funkcionalnosti (upis i dodjela uloga zaposlenicima)| | | | | 4h | 3h | 2h|
+| Testiranje funkcionalnosti i sigurnosti autentifikacije| | | | |5h |5h | 3h|
+| Deployanje aplikacije| | | | |8h |4h | |
+|Testiranje i povezivanje frontenda s backend API-jem| | | | |5h |5h | 2h| 
+|Postavljanje React projekta i strukture komponenti|||4h|4h||||
 |Razvoj sučelja za prijavu|||8h|8h||||
-|Razvoj sučelja za dodatnu funkcionalnost (upis i dodjela uloga zaposlenicima)|||5h|5h|4 | 4| |
-|Izrada vizualnog dijela korisničkog sučelja| 4h |
-|Implementacija responzivnog dizajna|
-|Stilizacija komponenata| 3h |
+|Razvoj sučelja za dodatnu funkcionalnost (upis i dodjela uloga zaposlenicima)|||5h|5h|4h | 4h| |
+|Izrada vizualnog dijela korisničkog sučelja| 7h |
+|Implementacija responzivnog dizajna| 
+|Stilizacija komponenata| 5h |
 
 # Dijagram pregleda promjena
 ![dijagram pregleda promjena](https://github.com/user-attachments/assets/b04ac977-8940-4d32-bd0c-44279a3f80db)

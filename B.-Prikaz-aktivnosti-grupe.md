@@ -54,6 +54,36 @@
 > * prezentacija napravljenih dijagrama obrazaca uporabe
 > * prezentacija izrađenih sekvencijskih dijagrama
 
+8.sastanak
+* Datum: 9. prosinca 2024.
+* Prisustvovali: A. Vitas, A. Lubina, L. Mišak, L. Mastelić, L. Kolačević, N. Jelić
+* Teme sastanka: 
+> * sastanak s asistentom 
+> * uvid u bodovanje Beta verzije aplikacije
+> * prezentacija dodanih funkcionalnosti i deployane aplikacije
+
+9.sastanak
+* Datum: 19. prosinca 2024.
+* Prisustvovali: L. Mišak, L. Kolačević, N. Jelić
+* Teme sastanka: 
+> * sastanak s asistentom 
+> * pojašnjenje dodatnih pitanja oko izrade i funkcionalnosti aplikacije
+
+10.sastanak
+* Datum: 15. siječanj 2024.
+* Prisustvovali: A. Vitas, A. Lubina, L. Mišak, L. Mastelić, L. Kolačević, N. Jelić
+* Teme sastanka: 
+> * sastanak s asistentom 
+> * prezentacija Alfa verzije aplikacije
+
+11.sastanak
+* Datum: 22. siječanj 2024.
+* Prisustvovali: L. Kolačević, N. Jelić
+* Teme sastanka: 
+> * sastanak s asistentom 
+> * diskusija oko prezentacije projekta i načina ispitivanja
+
+
 # Plan rada
 | Tjedan  | Zadatci |
 | ------------- | ------------- | 

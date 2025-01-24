@@ -138,6 +138,6 @@
 |Stilizacija komponenata| 3h |
 
 # Dijagram pregleda promjena
-
+![dijagram pregleda promjena](https://github.com/user-attachments/assets/b04ac977-8940-4d32-bd0c-44279a3f80db)
 
 # Ključni izazovi i rješenja

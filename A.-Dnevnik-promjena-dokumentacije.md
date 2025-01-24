@@ -23,4 +23,4 @@
 | 0.20 | Izmjena opisa baze podataka, dodan novi relacijski dijagram baze  | Antonia Lubina | 21.1.2025. |
 | 0.21 | Dodani dijagram razmještaja i dijagram komponenata  | Antonia Lubina | 21.1.2025. |
 | 0.22 | Izmjena dijagrama, dodani tekstualni opisi, dodani dijagrami razreda  | Antonia Lubina | 22.1.2025. |
-| 0.22 | Završne izmjene dokumentacije  | Antonia Lubina | 24.1.2025. |
+| 0.23 | Završne izmjene dokumentacije  | Antonia Lubina | 24.1.2025. |

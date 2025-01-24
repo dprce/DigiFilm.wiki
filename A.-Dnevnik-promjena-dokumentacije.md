@@ -24,3 +24,4 @@
 | 0.21 | Dodani dijagram razmještaja i dijagram komponenata  | Antonia Lubina | 21.1.2025. |
 | 0.22 | Izmjena dijagrama, dodani tekstualni opisi, dodani dijagrami razreda  | Antonia Lubina | 22.1.2025. |
 | 0.23 | Završne izmjene dokumentacije  | Antonia Lubina | 24.1.2025. |
+| 0.24 | Popunjavanje prikaza aktivnosti grupe  | Nika Jelić | 24.1.2025. |

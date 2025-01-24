@@ -142,4 +142,10 @@
 
 # Ključni izazovi i rješenja
 * Zaključno: 
-** Projektni zadatak je uspješno završen, unatoč izazovima s kojima se tim suočio tijekom razvoja.
+> * Projektni zadatak je uspješno završen, unatoč izazovima s kojima se tim suočio tijekom razvoja.
+* Opis izazova:
+> * Neiskustvo članova tima u korištenju specifičnih tehnologija i alata, što je usporilo početne faze razvoja.
+> * Tehnički problemi poput deployanja 
+* Rješenja:
+> * Kontinuirano učenje i usavršavanje korištenja novih tehnologija te međusobno pomaganje članova unutar tima
+

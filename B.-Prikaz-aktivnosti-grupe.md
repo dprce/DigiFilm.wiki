@@ -146,6 +146,7 @@
 * Opis izazova:
 > * Neiskustvo članova tima u korištenju specifičnih tehnologija i alata, što je usporilo početne faze razvoja.
 > * Tehnički problemi poput deployanja 
+> * Usklađivanje rada na projektu s ostalim fakultetskim obavezama te ispunjenje svih zahtjeva do zadanih rokova 
 * Rješenja:
 > * Kontinuirano učenje i usavršavanje korištenja novih tehnologija te međusobno pomaganje članova unutar tima
-
+> * Jasna podjela zadataka uz redovitu komunikaciju putem Whatsappa i sastanaka uživo

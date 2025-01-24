@@ -140,4 +140,4 @@
 # Dijagram pregleda promjena
 
 
-#Ključni izazovi i rješenja
+# Ključni izazovi i rješenja

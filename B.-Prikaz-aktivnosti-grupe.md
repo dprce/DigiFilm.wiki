@@ -92,6 +92,11 @@
 | 3.  | Izrada sheme baze podataka, izrada osnovne arhitekture poslužitelja  |
 | 4.  | Izrada i implementacija funkcija za login te drugih temeljnih funkcionalnosti  | 
 | 5.  | Finalizacija, deployment i predaja prve verzije projekta  | 
+| 6.  | Dodavanje dodatnih funkcionalnosti poput Bar code čitaća  | 
+| 7.  | Implementiranje optimizacijskih algoritama za poboljšanje performansi| 
+| 8.  | Razrada dodatnih funkcionalnosti, poput generiranja PDF-ova, te povezivanje backend i frontenda za te nove funkcionalnosti | 
+| 9.  | Poboljšanje dizajna, ispravljanje pogrešaka i bugova, kao i ažuriranje dokumentacije | 
+| 10. | Finalno razrađivanje detalja aplikacije te deployment završne verzije  | 
 
 # Tablica aktivnosti
 | Stavka  | Anamaria Vitas | Antonia Lubina | Lovro Mišak | Lovre Mastelić | Dominik Prce | Luka Kolačević | Nika Jelić |
@@ -131,3 +136,8 @@
 |Izrada vizualnog dijela korisničkog sučelja| 4h |
 |Implementacija responzivnog dizajna|
 |Stilizacija komponenata| 3h |
+
+# Dijagram pregleda promjena
+
+
+#Ključni izazovi i rješenja
